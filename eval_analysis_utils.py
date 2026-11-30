@@ -1,5 +1,6 @@
 """
-Copied exactly from the course.
+Copied from the course, with an added score_predictions function for accuracy,
+macro-F1 and invalid-response rate.
 """
 
 import os
@@ -47,3 +48,28 @@ def evaluate_predictions(output_path, model_name, instruction_type, print_result
             print("--------------------------------")
 
     return dict_performance
+
+def score_predictions(gold_labels, predictions):
+    """
+    Calculates classification scores and the fraction of invalid responses.
+    """
+    if len(gold_labels) != len(predictions) or len(gold_labels) == 0:
+        raise ValueError("Provide equally sized, non-empty label lists.")
+
+    # Only the four emotion classes contribute to macro-F1.
+    # Invalid predictions still count as errors.
+    labels = [0, 1, 2, 3]
+
+    return {
+        "accuracy": accuracy_score(gold_labels, predictions),
+        "macro_f1": f1_score(
+            gold_labels,
+            predictions,
+            labels=labels,
+            average="macro",
+            zero_division=0,
+        ),
+        "invalid_rate": sum(
+            prediction not in labels for prediction in predictions
+        ) / len(predictions),
+    }
