@@ -1,5 +1,6 @@
 """
-Copied exactly from the course.
+Copied from the course, except for _create_text_from_example, which was adapted
+for emotion classification using prompts.py.
 """
 
 import argparse
@@ -13,6 +14,7 @@ import torch
 from transformers import AutoTokenizer,AutoModelForCausalLM, DataCollatorForLanguageModeling
 from peft import LoraConfig, get_peft_model
 from trl import SFTConfig, SFTTrainer
+from prompts import INSTRUCTION, LABEL_TO_LETTER
 
 class FineTuning:
     def __init__(self, device: str, model_name: str, use_bf16: bool):
@@ -82,20 +84,13 @@ class FineTuning:
         self.model.print_trainable_parameters()
 
     def _create_text_from_example(self, example):
-        instruction = """You are a bot that predicts the category of a news article.
-        The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology.
-        Just respond with the letter of the category (A/B/C/D).\n\n"""
+        text, label = example
 
-        #{0: "World", 1: "Sports", 2: "Business", 3: "Science/Technology"}
-        map_label_to_topic = {0: "A", 1: "B", 2: "C", 3: "D"}
-        topic = map_label_to_topic[example[1]]
-
-        instance = f"Input: {example[0]}\nAnswer:"
-        datapoint = [{"role": "system", "content": f"{instruction}"},
-                    {"role": "user", "content": instance},
-                    {"role": "assistant", "content": topic}]
-
-        return datapoint
+        return [
+            {"role": "system", "content": INSTRUCTION},
+            {"role": "user", "content": f"Input: {text}\nAnswer:"},
+            {"role": "assistant", "content": LABEL_TO_LETTER[label]},
+        ]
 
     def _format_chat(self, example):
         # Format the training and validation prompts

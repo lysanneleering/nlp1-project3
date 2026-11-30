@@ -1,5 +1,7 @@
 """
-Copied exactly from the course.
+Copied from the course, except for parse_generated_string, which was adapted
+to convert single answer letters (A/B/C/D) to label IDs and return -1 for
+invalid responses.
 """
 
 # Import relevant packages
@@ -12,6 +14,7 @@ import random
 from transformers import AutoTokenizer, AutoModelForCausalLM, set_seed
 from peft import PeftModel
 from tqdm import tqdm
+from prompts import LETTER_TO_LABEL
 
 class Generation:
     def __init__(self, model_name: str, device: str,
@@ -173,17 +176,8 @@ class Generation:
         return generated_tokens, grouped
 
 def parse_generated_string(generated_string: str) -> int:
-    if "A" in generated_string:
-        return 0
-    elif "B" in generated_string:
-        return 1
-    elif "C" in generated_string:
-        return 2
-    elif "D" in generated_string:
-        return 3
-    else:
-        return -1
-
+    answer = generated_string.strip().upper()
+    return LETTER_TO_LABEL.get(answer, -1)
 
 if __name__ == "__main__":
     # Parse arguments
