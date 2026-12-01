@@ -1,7 +1,6 @@
 """
-Copied from the course, except for parse_generated_string, which was adapted
-to convert single answer letters (A/B/C/D) to label IDs and return -1 for
-invalid responses.
+Copied from the course, with adaptations to response parsing and
+tokenizer-output handling.
 """
 
 # Import relevant packages
@@ -15,6 +14,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM, set_seed
 from peft import PeftModel
 from tqdm import tqdm
 from prompts import LETTER_TO_LABEL
+from collections.abc import Mapping
 
 class Generation:
     def __init__(self, model_name: str, device: str,
@@ -67,10 +67,10 @@ class Generation:
         t = self.tokenizer.apply_chat_template(
             messages, add_generation_prompt=True, tokenize=True
         )
+        if isinstance(t, Mapping):
+            t = t["input_ids"]
         if isinstance(t, torch.Tensor):
             t = t.tolist()
-        if isinstance(t, dict):
-            t = t["input_ids"]
         # apply_chat_template may return a nested batch of size 1
         if len(t) > 0 and isinstance(t[0], list):
             t = t[0]
@@ -119,8 +119,6 @@ class Generation:
                 input_ids,
                 attention_mask=attention_mask,
                 do_sample=False,
-                temperature=0.0,
-                top_k=0,
                 **self._gen_kw(),
             )
         return self._decode_new_tokens(outputs, input_ids.shape[-1])

@@ -18,6 +18,7 @@ Choose one category:
 
 Respond with only the letter A, B, C, or D."""
 
+import random
 
 def build_instruction(examples=None, instruction=INSTRUCTION):
     """
@@ -33,3 +34,29 @@ def build_instruction(examples=None, instruction=INSTRUCTION):
         prompt += f"\nInput: {text}\nAnswer: {letter}\n"
 
     return prompt
+
+def select_examples(training_set, examples_per_class=1, seed=13, shuffle=False):
+    training_set = list(training_set)
+    candidates_by_class = []
+
+    for label in range(len(LABEL_NAMES)):
+        candidates = [
+            (text, example_label)
+            for text, example_label in training_set
+            if example_label == label
+        ]
+
+        random.Random(seed + label).shuffle(candidates)
+        candidates_by_class.append(candidates)
+
+    # First one example per class, then a second per class, and so on
+    examples = [
+        candidates_by_class[label][i]
+        for i in range(examples_per_class)
+        for label in range(len(LABEL_NAMES))
+    ]
+
+    if shuffle:
+        random.Random(seed).shuffle(examples)
+
+    return examples

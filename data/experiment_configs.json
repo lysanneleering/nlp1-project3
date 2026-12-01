@@ -1,0 +1,104 @@
+[
+  {
+    "name": "zero_shot_standard",
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "do_sample": false
+  },
+  {
+    "name": "zero_shot_reworded",
+    "instruction": "Which emotion is expressed in this text?\n\nSelect one option:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nYour answer must contain only the corresponding letter: A, B, C, or D.",
+    "do_sample": false
+  },
+  {
+    "name": "few_shot_four_examples",
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.\n\nHere are some examples:\n\nInput: whats with these boxes when i search google on chrome  #distracting\nAnswer: A\n\nInput: #Trends thread;'P)..it was in my #drafts&amp;now #posted 2 mins after my #birthday..so #close:'O!:''/...but anyway it #really was the #start of\nAnswer: B\n\nInput: @user So I worry about emphasis on 'keeping family together' as a guiding principle, due to my own experiences\nAnswer: C\n\nInput: Jorge deserves it, honestly. He's weak. #revolting #90dayfiance\nAnswer: D\n",
+    "do_sample": false
+  },
+  {
+    "name": "few_shot_eight_examples",
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.\n\nHere are some examples:\n\nInput: whats with these boxes when i search google on chrome  #distracting\nAnswer: A\n\nInput: #Trends thread;'P)..it was in my #drafts&amp;now #posted 2 mins after my #birthday..so #close:'O!:''/...but anyway it #really was the #start of\nAnswer: B\n\nInput: @user So I worry about emphasis on 'keeping family together' as a guiding principle, due to my own experiences\nAnswer: C\n\nInput: Jorge deserves it, honestly. He's weak. #revolting #90dayfiance\nAnswer: D\n\nInput: And it pisses me off more they killed people who surrendered. Hands up and all. If hands visible you shouldn't be fearing for your life\nAnswer: A\n\nInput: Only Geo is capable of cheering me up❤️❤️❤️\nAnswer: B\n\nInput: People want me to go pine ridge, little wound or Oelrichs. Starting to think about transferring but I wanna stay at cloud. Decisions man.\nAnswer: C\n\nInput: @user the tunnels! I shudder to think of the grimy tweets...\nAnswer: D\n",
+    "do_sample": false
+  },
+  {
+    "name": "few_shot_four_examples_different_selection",
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.\n\nHere are some examples:\n\nInput: @user they irritate me. Them and their inch thick made up masks\nAnswer: A\n\nInput: $FOGO max pessimism here and no bottom (yet).  Has a solid PE ratio for a restaurant.  Let's catch it at 8 level or 10 level if it comes.\nAnswer: B\n\nInput: Sorry to burst your bubble but it isn't that century anymore. Welcome to the 21st century.\nAnswer: C\n\nInput: Never leave me alone with my credit card. Nope nope mope.\nAnswer: D\n",
+    "do_sample": false
+  },
+  {
+    "name": "few_shot_four_examples_shuffled",
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.\n\nHere are some examples:\n\nInput: Jorge deserves it, honestly. He's weak. #revolting #90dayfiance\nAnswer: D\n\nInput: whats with these boxes when i search google on chrome  #distracting\nAnswer: A\n\nInput: #Trends thread;'P)..it was in my #drafts&amp;now #posted 2 mins after my #birthday..so #close:'O!:''/...but anyway it #really was the #start of\nAnswer: B\n\nInput: @user So I worry about emphasis on 'keeping family together' as a guiding principle, due to my own experiences\nAnswer: C\n",
+    "do_sample": false
+  },
+  {
+    "name": "zero_shot_sampling_low_temperature_seed0",
+    "do_sample": true,
+    "temperature": 0.3,
+    "top_p": 1.0,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 0
+  },
+  {
+    "name": "zero_shot_sampling_low_temperature_seed1",
+    "do_sample": true,
+    "temperature": 0.3,
+    "top_p": 1.0,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 1
+  },
+  {
+    "name": "zero_shot_sampling_low_temperature_seed2",
+    "do_sample": true,
+    "temperature": 0.3,
+    "top_p": 1.0,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 2
+  },
+  {
+    "name": "zero_shot_sampling_high_temperature_seed0",
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 0
+  },
+  {
+    "name": "zero_shot_sampling_high_temperature_seed1",
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 1
+  },
+  {
+    "name": "zero_shot_sampling_high_temperature_seed2",
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 2
+  },
+  {
+    "name": "zero_shot_sampling_top_p_seed0",
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 0
+  },
+  {
+    "name": "zero_shot_sampling_top_p_seed1",
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 1
+  },
+  {
+    "name": "zero_shot_sampling_top_p_seed2",
+    "do_sample": true,
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+    "seed": 2
+  }
+]
