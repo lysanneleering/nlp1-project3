@@ -1,0 +1,15 @@
+{
+  "name": "zero_shot_sampling_high_temperature_seed2",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter_path": null,
+  "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+  "decoding": "sampling",
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "seed": 2,
+  "batch_seed_rule": "seed + batch start index",
+  "max_new_tokens": 8,
+  "batch_size": 16,
+  "device": "cuda",
+  "number_of_examples": 374
+}

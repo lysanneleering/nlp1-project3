@@ -1,0 +1,22 @@
+path,reason
+zero_shot_standard_20261201_194643_551368,exact duplicate of validation/zero_shot_standard_20261201_202548_785915
+zero_shot_standard_20261130_233358_095585,not CUDA / batch size 16
+zero_shot_standard_20261130_224318_934861,not CUDA / batch size 16
+zero_shot_sampling_top_p_seed2_20261201_020332_603029,not CUDA / batch size 16
+zero_shot_sampling_top_p_seed1_20261201_015606_592269,not CUDA / batch size 16
+zero_shot_sampling_top_p_seed0_20261201_014840_829423,not CUDA / batch size 16
+zero_shot_sampling_low_temperature_seed2_20261201_011910_245735,not CUDA / batch size 16
+zero_shot_sampling_low_temperature_seed1_20261201_011143_579226,not CUDA / batch size 16
+zero_shot_sampling_low_temperature_seed0_20261201_010422_015396,not CUDA / batch size 16
+zero_shot_sampling_high_temperature_seed2_20261201_014118_429164,not CUDA / batch size 16
+zero_shot_sampling_high_temperature_seed1_20261201_013355_855846,not CUDA / batch size 16
+zero_shot_sampling_high_temperature_seed0_20261201_012632_333641,not CUDA / batch size 16
+zero_shot_reworded_20261130_234113_280805,not CUDA / batch size 16
+lora_zero_shot_standard_20261201_194546_990744,exact duplicate of validation/lora_zero_shot_standard_20261201_194600_380180
+few_shot_four_examples_shuffled_20261201_004718_696141,not CUDA / batch size 16
+few_shot_four_examples_different_selection_20261201_003117_009715,not CUDA / batch size 16
+few_shot_four_examples_20261130_234837_523962,not CUDA / batch size 16
+few_shot_four_examples_20261130_231246_696398,not CUDA / batch size 16
+few_shot_eight_examples_20261201_194654_686182,exact duplicate of validation/few_shot_eight_examples_20261201_202756_535321
+few_shot_eight_examples_20261201_000540_562536,not CUDA / batch size 16
+checks/lora_zero_shot_standard_20261201_194353_083591,smoke test

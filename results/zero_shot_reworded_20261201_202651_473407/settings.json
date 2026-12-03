@@ -1,0 +1,15 @@
+{
+  "name": "zero_shot_reworded",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter_path": null,
+  "instruction": "Which emotion is expressed in this text?\n\nSelect one option:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nYour answer must contain only the corresponding letter: A, B, C, or D.",
+  "decoding": "greedy",
+  "temperature": null,
+  "top_p": null,
+  "seed": null,
+  "batch_seed_rule": null,
+  "max_new_tokens": 8,
+  "batch_size": 16,
+  "device": "cuda",
+  "number_of_examples": 374
+}

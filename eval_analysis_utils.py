@@ -73,3 +73,58 @@ def score_predictions(gold_labels, predictions):
             prediction not in labels for prediction in predictions
         ) / len(predictions),
     }
+
+def score_consistency(
+    original_predictions,
+    paraphrased_predictions
+):
+
+    if (
+        len(original_predictions)
+        != len(paraphrased_predictions)
+        or len(original_predictions) == 0
+    ):
+        raise ValueError(
+            "Predictions must correspond to the same examples."
+        )
+
+    valid_labels = {0, 1, 2, 3}
+
+    pairs = list(zip(
+        original_predictions,
+        paraphrased_predictions
+    ))
+
+    agreement = sum(
+        original == paraphrased
+        for original, paraphrased in pairs
+    )
+
+    valid_pairs = [
+        (original, paraphrased)
+        for original, paraphrased in pairs
+        if original in valid_labels
+        and paraphrased in valid_labels
+    ]
+
+    valid_agreement = sum(
+        original == paraphrased
+        for original, paraphrased in valid_pairs
+    )
+
+    return {
+        "raw_consistency": agreement / len(pairs),
+
+        "valid_consistency": (
+            valid_agreement / len(valid_pairs)
+            if valid_pairs else float("nan")
+        ),
+
+        "valid_pair_rate": (
+            len(valid_pairs) / len(pairs)
+        ),
+
+        "valid_agreement_rate": (
+            valid_agreement / len(pairs)
+        )
+    }

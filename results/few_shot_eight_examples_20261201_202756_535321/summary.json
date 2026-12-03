@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.4839572192513369,
+  "macro_f1": 0.36533316250348763,
+  "invalid_rate": 0.0,
+  "runtime_seconds": 10.894862549000209,
+  "seconds_per_example": 0.029130648526738526
+}

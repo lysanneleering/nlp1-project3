@@ -1,0 +1,15 @@
+{
+  "name": "lora_zero_shot_standard",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter_path": "lora-models/lr5e-5/qwen-0.5b-instruct-fold-0/lora-adapter",
+  "instruction": "Classify the emotion expressed in the following text.\n\nChoose one category:\n(A) anger\n(B) joy\n(C) optimism\n(D) sadness\n\nRespond with only the letter A, B, C, or D.",
+  "decoding": "greedy",
+  "temperature": null,
+  "top_p": null,
+  "seed": null,
+  "batch_seed_rule": null,
+  "max_new_tokens": 8,
+  "batch_size": 8,
+  "device": "cuda",
+  "number_of_examples": 374
+}

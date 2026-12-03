@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Models and checkpoints
+lora-models/
+lora-tuning/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Cache and environment
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+.venv/
+.env
+
+
+# GloVe embeddings
+glove.twitter.27B.25d.txt
+glove.twitter.27B.zip
+
+# Trained models and checkpoints
+lora-models/
+lora-tuning/
+checkpoint-*/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Cache
+__pycache__/
+.ipynb_checkpoints/
+.env
+

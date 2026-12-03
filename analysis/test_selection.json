@@ -1,0 +1,30 @@
+{
+  "selection_metric": "validation macro-F1",
+  "winner": "LoRA zero-shot",
+  "conditions": [
+    {
+      "model_name": "LoRA zero-shot",
+      "name": "lora_zero_shot_standard",
+      "validation_run": "validation/lora_zero_shot_standard_20261201_194600_380180",
+      "validation_macro_f1": 0.6497689827985123
+    },
+    {
+      "model_name": "LoRA eight-shot",
+      "name": "lora_few_shot_eight_examples",
+      "validation_run": "validation/lora_few_shot_eight_examples_20261201_194619_206028",
+      "validation_macro_f1": 0.49819014726569155
+    },
+    {
+      "model_name": "Eight-shot",
+      "name": "few_shot_eight_examples",
+      "validation_run": "validation/few_shot_eight_examples_20261201_202756_535321",
+      "validation_macro_f1": 0.36533316250348763
+    },
+    {
+      "model_name": "Zero-shot",
+      "name": "zero_shot_standard",
+      "validation_run": "validation/zero_shot_standard_20261201_202548_785915",
+      "validation_macro_f1": 0.28118251771647557
+    }
+  ]
+}

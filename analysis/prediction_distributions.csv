@@ -1,0 +1,81 @@
+split,model,emotion,gold_count,predicted_count
+validation,Zero-shot,anger,160,214
+validation,Zero-shot,joy,97,1
+validation,Zero-shot,optimism,28,4
+validation,Zero-shot,sadness,89,155
+validation,Zero-shot,invalid,0,0
+validation,Eight-shot,anger,160,208
+validation,Eight-shot,joy,97,16
+validation,Eight-shot,optimism,28,21
+validation,Eight-shot,sadness,89,129
+validation,Eight-shot,invalid,0,0
+validation,LoRA zero-shot,anger,160,169
+validation,LoRA zero-shot,joy,97,73
+validation,LoRA zero-shot,optimism,28,19
+validation,LoRA zero-shot,sadness,89,113
+validation,LoRA zero-shot,invalid,0,0
+validation,LoRA eight-shot,anger,160,86
+validation,LoRA eight-shot,joy,97,82
+validation,LoRA eight-shot,optimism,28,30
+validation,LoRA eight-shot,sadness,89,176
+validation,LoRA eight-shot,invalid,0,0
+test,Zero-shot,anger,558,788
+test,Zero-shot,joy,358,6
+test,Zero-shot,optimism,123,13
+test,Zero-shot,sadness,382,614
+test,Zero-shot,invalid,0,0
+test,Eight-shot,anger,558,709
+test,Eight-shot,joy,358,47
+test,Eight-shot,optimism,123,122
+test,Eight-shot,sadness,382,543
+test,Eight-shot,invalid,0,0
+test,LoRA zero-shot,anger,558,606
+test,LoRA zero-shot,joy,358,335
+test,LoRA zero-shot,optimism,123,64
+test,LoRA zero-shot,sadness,382,416
+test,LoRA zero-shot,invalid,0,0
+test,LoRA eight-shot,anger,558,300
+test,LoRA eight-shot,joy,358,334
+test,LoRA eight-shot,optimism,123,150
+test,LoRA eight-shot,sadness,382,637
+test,LoRA eight-shot,invalid,0,0
+ood,Zero-shot,anger,131,190
+ood,Zero-shot,joy,93,1
+ood,Zero-shot,optimism,107,1
+ood,Zero-shot,sadness,102,241
+ood,Zero-shot,invalid,0,0
+ood,Eight-shot,anger,131,192
+ood,Eight-shot,joy,93,33
+ood,Eight-shot,optimism,107,51
+ood,Eight-shot,sadness,102,157
+ood,Eight-shot,invalid,0,0
+ood,LoRA zero-shot,anger,131,154
+ood,LoRA zero-shot,joy,93,142
+ood,LoRA zero-shot,optimism,107,14
+ood,LoRA zero-shot,sadness,102,123
+ood,LoRA zero-shot,invalid,0,0
+ood,LoRA eight-shot,anger,131,91
+ood,LoRA eight-shot,joy,93,162
+ood,LoRA eight-shot,optimism,107,29
+ood,LoRA eight-shot,sadness,102,151
+ood,LoRA eight-shot,invalid,0,0
+paraphrases,Zero-shot,anger,160,195
+paraphrases,Zero-shot,joy,97,2
+paraphrases,Zero-shot,optimism,28,0
+paraphrases,Zero-shot,sadness,89,177
+paraphrases,Zero-shot,invalid,0,0
+paraphrases,Eight-shot,anger,160,177
+paraphrases,Eight-shot,joy,97,27
+paraphrases,Eight-shot,optimism,28,4
+paraphrases,Eight-shot,sadness,89,166
+paraphrases,Eight-shot,invalid,0,0
+paraphrases,LoRA zero-shot,anger,160,153
+paraphrases,LoRA zero-shot,joy,97,83
+paraphrases,LoRA zero-shot,optimism,28,17
+paraphrases,LoRA zero-shot,sadness,89,121
+paraphrases,LoRA zero-shot,invalid,0,0
+paraphrases,LoRA eight-shot,anger,160,53
+paraphrases,LoRA eight-shot,joy,97,132
+paraphrases,LoRA eight-shot,optimism,28,20
+paraphrases,LoRA eight-shot,sadness,89,169
+paraphrases,LoRA eight-shot,invalid,0,0

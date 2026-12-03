@@ -1,0 +1,62 @@
+[
+  {
+    "id": 0,
+    "original_text": "@user @user Oh, hidden revenge and anger...I rememberthe time,she rebutted you.",
+    "text": "I remember the time she rebutted you.",
+    "label": 0
+  },
+  {
+    "id": 1,
+    "original_text": "if not then #teamchristine bc all tana has done is provoke her by tweeting shady shit and trying to be a hard bitch begging for a fight",
+    "text": "If not, all tana has done is provoke her by using shady shit and begging for a fight.",
+    "label": 0
+  },
+  {
+    "id": 2,
+    "original_text": "Hey @user #Fields in #skibbereen give your online delivery service a horrible name. 1.5 hours late on the 1 hour delivery window.",
+    "text": "The online delivery service is late by 1.5 hours.",
+    "label": 0
+  },
+  {
+    "id": 3,
+    "original_text": "Why have #Emmerdale had to rob #robron of having their first child together for that vile woman/cheating sl smh #bitter",
+    "text": "bron had to have their first child with a woman who cheated and was vile.",
+    "label": 0
+  },
+  {
+    "id": 4,
+    "original_text": "@user I would like to hear a podcast of you going off refuting her entire article. Extra indignation please.",
+    "text": "I would like to hear you refuting her entire article.",
+    "label": 0
+  },
+  {
+    "id": 5,
+    "original_text": "If I have to hear one more time how I am intimidate men... I'm going to explode! Why are guys these days so pussified?",
+    "text": "I'm going to explode if I have to hear how I intimidate men again.",
+    "label": 0
+  },
+  {
+    "id": 6,
+    "original_text": "depression sucks😔",
+    "text": "Depression sucks.",
+    "label": 3
+  },
+  {
+    "id": 7,
+    "original_text": "O, the melancholy Catacombs quickly wandered about the Rue Morgue, Madman!",
+    "text": "The Catacombs were interested in the Rue Morgue, Madman!",
+    "label": 3
+  },
+  {
+    "id": 8,
+    "original_text": "#RIPBiwott I think Robert oukos soul can now rejoice and rest in peace. Call an evil man evil and a good man a good man. He was an evil man",
+    "text": "Robert oukos soul can now rest in peace.",
+    "label": 0
+  },
+  {
+    "id": 9,
+    "original_text": "@user @user *on his back. Apologies for retweeting a tweet with grammatical error #mybad 😱",
+    "text": "The user apologized for his mistake.",
+    "label": 3
+  }
+]

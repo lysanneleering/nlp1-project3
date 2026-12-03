@@ -15,6 +15,7 @@ from peft import PeftModel
 from tqdm import tqdm
 from prompts import LETTER_TO_LABEL
 from collections.abc import Mapping
+from  prompts import INSTRUCTION
 
 class Generation:
     def __init__(self, model_name: str, device: str,
@@ -200,9 +201,7 @@ if __name__ == "__main__":
 
     original_model_name = args.model_name.split("-ft")[0]
 
-    instruction = """You are a bot that predicts the category of a news article.
-            The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology.
-            Just respond with the letter of the category (A/B/C/D)."""
+    instruction = INSTRUCTION
     if args.instruction_type == "few-shot":
         # We use 1 sampled instance from each class from the training set to create the few-shot examples
         examples_folds = {}

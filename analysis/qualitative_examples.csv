@@ -1,0 +1,33 @@
+index,text,gold,prediction_a,prediction_b,comparison,outcome
+62,Not sure tequila shots at my family birthday meal is up there with the best ideas I've ever had #grim,sadness,anger,sadness,Zero-shot -> LoRA zero-shot,wrong_to_correct
+192,When you just don't know where to go or what to do next.. in life..🤔 #lost,sadness,anger,sadness,Zero-shot -> LoRA zero-shot,wrong_to_correct
+318,@user I will not fall to the dark side😂😂,joy,anger,joy,Zero-shot -> LoRA zero-shot,wrong_to_correct
+161,"When Duane Allman died, I learned to appreciate Stevie Ray Vaughan. True story.  #blues #legends",optimism,sadness,optimism,Zero-shot -> LoRA zero-shot,wrong_to_correct
+163,@user Happy birthday to you #beautiful Kylie! 🤗😙❤🎁🎂🥂,joy,sadness,joy,Zero-shot -> LoRA zero-shot,wrong_to_correct
+194,work is going to kill me and 5 o'clock is nowhere near 😟,sadness,anger,sadness,Zero-shot -> LoRA zero-shot,wrong_to_correct
+51,Jeong su is easy to get along with everybody likes him and not intimidated by him.. I like him.. he reminds me of seunghoon,joy,optimism,joy,Zero-shot -> LoRA zero-shot,wrong_to_correct
+97,Remember your identity is in Christ. Give the sting of rejection to Christ. He’s been there he’s done that and He has the scars to prove it.,optimism,sadness,optimism,Zero-shot -> LoRA zero-shot,wrong_to_correct
+156,And the United fan boys cover their eyes in horror,anger,anger,sadness,Zero-shot -> LoRA zero-shot,correct_to_wrong
+288,Lost my appetite for the past 5 days and I swear I already lost 3 pounds #depressing #at #least #i #will #be #skinny #for #pride #weekend,sadness,sadness,anger,Zero-shot -> LoRA zero-shot,correct_to_wrong
+55,maybe me and joey should have ignored each other on tinder and posted it on social media for a trip to Hawaii ☹️ #bitter,anger,anger,sadness,Zero-shot -> LoRA zero-shot,correct_to_wrong
+199,I literally love Paul so much #BB19 #pissed 😂,anger,anger,joy,Zero-shot -> LoRA zero-shot,correct_to_wrong
+243,@user Send me a FR: Jaygerrr and I'll smoke you on madden when it comes out 😂🤙,anger,anger,sadness,Zero-shot -> LoRA zero-shot,correct_to_wrong
+152,@user burning up damn,anger,anger,joy,Zero-shot -> LoRA zero-shot,correct_to_wrong
+346,"#IndiaAgainstIslamists #RadicalIslam possess the danger not only2 #India ,but also 2the world .Its time 4 uprooting the source f #terrorism",sadness,sadness,anger,Zero-shot -> LoRA zero-shot,correct_to_wrong
+366,@user @user What a joyless cunt.,anger,anger,joy,Zero-shot -> LoRA zero-shot,correct_to_wrong
+305,If God had a plan he would've made already #discouraged,sadness,anger,sadness,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+245,@user @user The only word worse than 'moist' in my opinion is 'scrape'. #ugh #shudder,sadness,anger,sadness,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+272,@user #terrible lol I'm kidding,joy,sadness,joy,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+26,"----- #phobia = irrational fear of or aversion to something. Synonyms: dread, horror, terror, dislike, distaste, aversion BUT not a crime",anger,sadness,anger,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+129,@user CNN's Wolf Blitzer calls you an American astronaut and you don't correct him? #dissapointed,sadness,anger,sadness,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+350,"@user @user whose customers love it. Imagine being a hack these days, having to sing the tune the paymaster calls. #dismal",sadness,anger,sadness,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+137,When you have just about enough @user in your jar at work for 1/4 of a slice of toast 😩😩 #unhappy,sadness,anger,sadness,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+351,All and boy play n0 no play dull and mᴬkes.,sadness,anger,sadness,LoRA zero-shot -> LoRA eight-shot,wrong_to_correct
+135,"+++ '#Dearly #beloved, avenge not yourselves, but rather give place unto #wrath: for it is #written, #Vengeance is #mine; I …' #Romans12v19",optimism,optimism,joy,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+94,@user @user culture &amp; language already protected.\n£ on 'promoting Welsh' better spent on Tourism or our dreadful schools ed record,anger,anger,sadness,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+167,"Hey buddy, I just came by to feed my Venus Flytrap. —Sue (S1E13) #glee",joy,joy,sadness,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+324,@user The ignorance of the left is shocking,anger,anger,sadness,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+58,"@user Nope, thanks though. It took me yrs to find my hubby and he's great.  He makes life great. # he really is #awesomeness",joy,joy,optimism,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+292,@user You would have been raging as it was probably put in place instead of an extra crisp,anger,anger,sadness,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+369,"@user @user If #trump #whitehouse aren't held accountable for their actions,what precedent is being set for future presidencies. #nightmare",anger,anger,sadness,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
+337,"Don't let hatred grow in you, otherwise everything in your life will be affected. It will distract &amp; anger you. It will often end in regret.",anger,anger,sadness,LoRA zero-shot -> LoRA eight-shot,correct_to_wrong
