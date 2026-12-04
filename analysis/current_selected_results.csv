@@ -440,6 +440,96 @@ Choose one category:
 (D) sadness
 
 Respond with only the letter A, B, C, or D.",greedy,,,,,8,16,cuda,1421,0.4560168895144265,0.28870118941048584,0.0,12.915535805000218,0.009089047012667288,test,results/test/zero_shot_standard_20261201_203644_205933,base
+few_shot_eight_examples,Qwen/Qwen2.5-0.5B-Instruct,,"Classify the emotion expressed in the following text.
+
+Choose one category:
+(A) anger
+(B) joy
+(C) optimism
+(D) sadness
+
+Respond with only the letter A, B, C, or D.
+
+Here are some examples:
+
+Input: whats with these boxes when i search google on chrome  #distracting
+Answer: A
+
+Input: #Trends thread;'P)..it was in my #drafts&amp;now #posted 2 mins after my #birthday..so #close:'O!:''/...but anyway it #really was the #start of
+Answer: B
+
+Input: @user So I worry about emphasis on 'keeping family together' as a guiding principle, due to my own experiences
+Answer: C
+
+Input: Jorge deserves it, honestly. He's weak. #revolting #90dayfiance
+Answer: D
+
+Input: And it pisses me off more they killed people who surrendered. Hands up and all. If hands visible you shouldn't be fearing for your life
+Answer: A
+
+Input: Only Geo is capable of cheering me up❤️❤️❤️
+Answer: B
+
+Input: People want me to go pine ridge, little wound or Oelrichs. Starting to think about transferring but I wanna stay at cloud. Decisions man.
+Answer: C
+
+Input: @user the tunnels! I shudder to think of the grimy tweets...
+Answer: D
+",greedy,,,,,8,16,cuda,374,0.47058823529411764,0.3355971014425501,0.0,30.758925542992074,0.08224311642511249,typos,results/typos/few_shot_eight_examples_20261204_120518_719846,base
+lora_few_shot_eight_examples,Qwen/Qwen2.5-0.5B-Instruct,lora-models/rank64_epochs2/qwen-0.5b-instruct-fold-0/lora-adapter,"Classify the emotion expressed in the following text.
+
+Choose one category:
+(A) anger
+(B) joy
+(C) optimism
+(D) sadness
+
+Respond with only the letter A, B, C, or D.
+
+Here are some examples:
+
+Input: whats with these boxes when i search google on chrome  #distracting
+Answer: A
+
+Input: #Trends thread;'P)..it was in my #drafts&amp;now #posted 2 mins after my #birthday..so #close:'O!:''/...but anyway it #really was the #start of
+Answer: B
+
+Input: @user So I worry about emphasis on 'keeping family together' as a guiding principle, due to my own experiences
+Answer: C
+
+Input: Jorge deserves it, honestly. He's weak. #revolting #90dayfiance
+Answer: D
+
+Input: And it pisses me off more they killed people who surrendered. Hands up and all. If hands visible you shouldn't be fearing for your life
+Answer: A
+
+Input: Only Geo is capable of cheering me up❤️❤️❤️
+Answer: B
+
+Input: People want me to go pine ridge, little wound or Oelrichs. Starting to think about transferring but I wanna stay at cloud. Decisions man.
+Answer: C
+
+Input: @user the tunnels! I shudder to think of the grimy tweets...
+Answer: D
+",greedy,,,,,8,8,cuda,374,0.7727272727272727,0.7242437614120512,0.0,35.45658519299468,0.0948037037245847,typos,results/typos/lora_few_shot_eight_examples_20261204_120633_409292,rank64_epochs2
+lora_zero_shot_standard,Qwen/Qwen2.5-0.5B-Instruct,lora-models/rank64_epochs2/qwen-0.5b-instruct-fold-0/lora-adapter,"Classify the emotion expressed in the following text.
+
+Choose one category:
+(A) anger
+(B) joy
+(C) optimism
+(D) sadness
+
+Respond with only the letter A, B, C, or D.",greedy,,,,,8,8,cuda,374,0.767379679144385,0.7272848614564869,0.0,15.054503802995896,0.04025268396522967,typos,results/typos/lora_zero_shot_standard_20261204_120426_742789,rank64_epochs2
+zero_shot_standard,Qwen/Qwen2.5-0.5B-Instruct,,"Classify the emotion expressed in the following text.
+
+Choose one category:
+(A) anger
+(B) joy
+(C) optimism
+(D) sadness
+
+Respond with only the letter A, B, C, or D.",greedy,,,,,8,16,cuda,374,0.4786096256684492,0.27019923109278887,0.0,9.344579565018648,0.02498550685833863,typos,results/typos/zero_shot_standard_20261204_120334_465274,base
 zero_shot_standard,Qwen/Qwen2.5-0.5B-Instruct,,"Classify the emotion expressed in the following text.
 
 Choose one category:

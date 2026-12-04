@@ -135,7 +135,24 @@ class FineTuning:
         trainer = SFTTrainer(model=self.model, args=self.training_args, train_dataset=tokenized_training_dataset, 
                             eval_dataset=tokenized_validation_dataset, data_collator=data_collator, processing_class=self.tokenizer)
 
+        if torch.cuda.is_available():
+            torch.cuda.synchronize()
+            torch.cuda.reset_peak_memory_stats()
+
         trainer.train()
+        if torch.cuda.is_available():
+            torch.cuda.synchronize()
+
+            peak_allocated = (
+                torch.cuda.max_memory_allocated() / 1024**3
+            )
+
+            peak_reserved = (
+                torch.cuda.max_memory_reserved() / 1024**3
+            )
+
+            print(f"Peak allocated GPU memory: {peak_allocated:.3f} GiB")
+            print(f"Peak reserved GPU memory: {peak_reserved:.3f} GiB")
 
         # Save train/eval losses logged during training
         fold_dir = f"{output_dir}/{self.model_name}-fold-{fold}"
