@@ -43,6 +43,6 @@ git lfs pull --include="data/cross_validation_sets.pkl"
 
 ## Interpretation and attribution
 
-Choose configurations using validation results, then report test performance.sCompare robustness using matched original and modified examples. CPU and GPU runs are kept separate for the typo comparison. Saved inference timings exclude model loading and training. Differing batch sizes limit speed comparisons.
+Choose configurations using validation results, then report test performance.Compare robustness using matched original and modified examples. CPU and GPU runs are kept separate for the typo comparison. Saved inference timings exclude model loading and training. Differing batch sizes limit speed comparisons.
 
 Code is based on `nlp-illc/nlp1-student`. Individual file headers describe course reuse and project adaptations.
