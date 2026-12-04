@@ -14,7 +14,7 @@ def main():
     parser.add_argument("--experiment", default=None)
     parser.add_argument("--model", choices=["qwen-0.5b-instruct", "qwen-0.5b-instruct-ft-lora"], default="qwen-0.5b-instruct")
     parser.add_argument("--adapter-path", default=None)
-    parser.add_argument("--split", choices=["validation", "test", "ood", "paraphrases", "paraphrases_dipper"], default="validation")
+    parser.add_argument("--split", choices=["validation", "test", "ood", "paraphrases", "paraphrases_dipper", "typos"], default="validation")
     args = parser.parse_args()
 
     if args.batch_size < 1:
